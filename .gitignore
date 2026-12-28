@@ -7,4 +7,10 @@ assets/*.part
 .env
 build/
 dist/
+release/
 *.spec
+*.exe
+*.zip
+*.sha256
+SHA256SUMS.txt
+installer/*.bmp
