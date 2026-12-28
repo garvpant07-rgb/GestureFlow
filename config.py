@@ -1,7 +1,9 @@
 """Shared settings."""
+import sys
 from pathlib import Path
 
-MODEL_PATH = Path(__file__).parent / "assets" / "hand_landmarker.task"
+BASE_DIR = Path(getattr(sys, "_MEIPASS", Path(__file__).parent))
+MODEL_PATH = BASE_DIR / "assets" / "hand_landmarker.task"
 MODEL_URL = ("https://storage.googleapis.com/mediapipe-models/hand_landmarker/"
              "hand_landmarker/float16/1/hand_landmarker.task")
 CAMERA_INDEX = 0

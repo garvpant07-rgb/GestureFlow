@@ -1,0 +1,222 @@
+GestureFlow v1.0.0 — License & Third-Party Notices
+==================================================
+
+Project License
+---------------
+GestureFlow is free, open-source software licensed under the GNU General Public
+License v3.0 or later (GPL-3.0-or-later).
+Copyright (C) 2026 Garv Pant.
+
+Full project license text is provided in LICENSE and licenses/GPL-3.0.txt.
+
+Corresponding Source & Written Offer
+------------------------------------
+GestureFlow source code (including the exact v1.0.0 tag, build scripts, and
+PySide6 UI):
+  https://github.com/garvpant07-rgb/GestureFlow/tree/v1.0.0
+
+In accordance with GPL-3.0 Section 6 and LGPL-3.0 Section 4, corresponding source
+code for GestureFlow and its copyleft dependencies is publicly available at the
+official upstream repositories listed below. In addition, the author offers to
+provide a machine-readable copy of the corresponding source code for at least
+three (3) years from distribution via GitHub Issues:
+  https://github.com/garvpant07-rgb/GestureFlow/issues
+
+Dynamic Library Replacement (PyInstaller --onedir)
+--------------------------------------------------
+GestureFlow is packaged in PyInstaller --onedir mode so that dynamically linked
+libraries (including Qt6 / PySide6 / shiboken6 DLLs and Python extension modules)
+remain separate, replaceable files inside the `_internal` directory. Unused
+Qt Virtual Keyboard components are excluded from the distribution.
+
+Key Third-Party & Model Redistribution Terms
+--------------------------------------------
+1. Qt / PySide6 / shiboken6 (6.12.1) — LGPL-3.0-only (or GPL-2.0 / GPL-3.0)
+   Copyright (C) The Qt Company Ltd and contributors.
+   Full texts: licenses/LGPL-3.0.txt and licenses/GPL-3.0.txt
+   Upstream source:
+     - PySide6 / shiboken6: https://download.qt.io/official_releases/QtForPython/pyside6/
+     - Qt 6:                https://download.qt.io/official_releases/qt/
+     - Source mirrors:      https://code.qt.io/cgit/pyside/pyside-setup.git
+   Note: PySide6_Pdf and PySide6_WebEngine are excluded from the GestureFlow
+   desktop bundle. Qt Virtual Keyboard DLLs and plugins are removed during build.
+
+2. Google MediaPipe (1.4.0) & Hand Landmarker Model (hand_landmarker.task)
+   License: Apache License 2.0 (full text: licenses/Apache-2.0.txt)
+   Model:   hand_landmarker.task (float16, v1), redistributed unmodified for
+            strictly local, on-device inference.
+   Model URL:
+     https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+   Source:
+     https://github.com/google-ai-edge/mediapipe
+   Trademark notice: "MediaPipe" and "Google" are trademarks of Google LLC;
+   their mention does not imply endorsement of GestureFlow.
+
+3. OpenCV (opencv-contrib-python 5.1.0.95) & Bundled FFmpeg
+   - OpenCV library:     Apache License 2.0 (licenses/Apache-2.0.txt)
+   - Python wheel build: MIT License (Copyright Olli-Pekka Heinisuo)
+   - Bundled FFmpeg:     LGPL-2.1-or-later (full text: licenses/LGPL-2.1.txt)
+   - Full bundled codec & third-party notices:
+       licenses/OpenCV-LICENSE-3RD-PARTY.txt
+       _internal/cv2/LICENSE-3RD-PARTY.txt
+   Source:
+     - https://github.com/opencv/opencv
+     - https://github.com/opencv/opencv-python
+     - https://ffmpeg.org/download.html
+
+4. MouseInfo (0.1.3) — GPL-3.0-or-later
+   Transitive dependency of PyAutoGUI. Full text: licenses/GPL-3.0.txt
+   Source: https://github.com/asweigart/mouseinfo
+
+5. PyMsgBox (2.0.1)
+   Note: PyPI package metadata declares GPLv3+, while the upstream GitHub
+   repository (https://github.com/asweigart/PyMsgBox) specifies BSD-3-Clause.
+   Because GestureFlow itself is licensed GPL-3.0-or-later, redistribution is
+   compliant under either interpretation.
+
+6. certifi (2026.11.20) — MPL-2.0
+   Unmodified Mozilla CA root bundle. Full text: licenses/MPL-2.0.txt
+   Source: https://github.com/certifi/python-certifi
+
+7. PyInstaller (6.22.3) — GPL-2.0-or-later WITH Bootloader Exception
+   Build tool whose bootloader is embedded in GestureFlow.exe. The Bootloader
+   Exception permits distributing combined executables without restriction.
+   Full text: licenses/PyInstaller-COPYING.txt
+
+8. Inno Setup (6.7.3) — Inno Setup License
+   Copyright (C) 1997-2026 Jordan Russell. Portions Copyright (C) 2000-2026
+   Martijn Laan. All rights reserved. https://jrsoftware.org/
+   Full text: licenses/Inno-Setup-LICENSE.txt
+   Note: Inno Setup permits use for any purpose (free, open-source, or
+   commercial) provided original copyright/website notices remain intact.
+
+All Installed Python Packages in Release Build Environment
+----------------------------------------------------------
+
+* absl-py 2.5.1
+  License: Apache-2.0
+  Source:  https://github.com/abseil/abseil-py/blob/main/CHANGELOG.md
+
+* certifi 2026.11.20
+  License: MPL-2.0
+  Source:  https://github.com/certifi/python-certifi
+
+* cffi 2.1.1
+  License: MIT-0
+  Source:  https://cffi.readthedocs.io/
+
+* contourpy 1.4.0
+  License: BSD-3-Clause
+  Source:  https://github.com/contourpy/contourpy
+
+* cycler 0.12.1
+  License: BSD License
+  Source:  https://matplotlib.org/cycler/
+
+* flatbuffers 25.12.19
+  License: Apache 2.0
+  Source:  https://google.github.io/flatbuffers/
+
+* fonttools 4.69.1
+  License: MIT
+  Source:  http://github.com/fonttools/fonttools
+
+* kiwisolver 1.5.1
+  License: BSD License
+  Source:  https://github.com/nucleic/kiwi
+
+* matplotlib 3.11.2
+  License: Python Software Foundation License
+  Source:  https://matplotlib.org
+
+* mediapipe 1.4.0
+  License: Apache 2.0
+  Source:  https://github.com/google/mediapipe
+
+* MouseInfo 0.1.3
+  License: GPLv3+
+  Source:  https://github.com/asweigart/mouseinfo
+
+* numpy 2.5.5
+  License: BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0
+  Source:  https://numpy.org
+
+* opencv-contrib-python 5.1.0.95
+  License: Apache 2.0
+  Source:  https://github.com/opencv/opencv-python
+
+* pillow 13.0.0
+  License: MIT-CMU
+  Source:  https://pillow.readthedocs.io/en/stable/releasenotes/index.html
+
+* PyAutoGUI 0.9.54
+  License: BSD
+  Source:  https://github.com/asweigart/pyautogui
+
+* pycparser 3.12
+  License: BSD-3-Clause
+  Source:  https://github.com/eliben/pycparser
+
+* PyGetWindow 0.0.9
+  License: BSD
+  Source:  https://github.com/asweigart/pygetwindow
+
+* PyMsgBox 2.0.1
+  License: GNU General Public License v3 or later (GPLv3+)
+  Source:  https://github.com/asweigart/pymsgbox
+
+* pyparsing 3.3.4
+  License: MIT
+  Source:  https://pyparsing-docs.readthedocs.io/en/latest/
+
+* pyperclip 1.11.0
+  License: BSD
+  Source:  https://github.com/asweigart/pyperclip
+
+* PyRect 0.2.0
+  License: BSD
+  Source:  https://github.com/asweigart/pyrect
+
+* PyScreeze 1.0.1
+  License: MIT
+  Source:  https://github.com/asweigart/pyscreeze
+
+* PySide6 6.12.1
+  License: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+  Source:  https://pyside.org
+
+* PySide6_Addons 6.12.1
+  License: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+  Source:  https://pyside.org
+
+* PySide6_Essentials 6.12.1
+  License: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+  Source:  https://pyside.org
+
+* PySide6_Pdf 6.12.1.140 [excluded from GestureFlow desktop bundle]
+  License: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+  Source:  https://pyside.org
+
+* PySide6_WebEngine 6.12.1.140 [excluded from GestureFlow desktop bundle]
+  License: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+  Source:  https://pyside.org
+
+* python-dateutil 4.0.0
+  License: BSD-3-Clause
+  Source:  https://github.com/dateutil/dateutil
+
+* pytweening 1.2.0
+  License: MIT
+  Source:  https://github.com/asweigart/pytweening
+
+* shiboken6 6.12.1
+  License: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+  Source:  https://pyside.org
+
+* sounddevice 0.5.6
+  License: MIT
+  Source:  https://python-sounddevice.readthedocs.io/
+
+* tzdata 2026.6
+  License: Apache-2.0
+  Source:  https://github.com/python/tzdata
