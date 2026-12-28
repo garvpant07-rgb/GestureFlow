@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+assets/*.task
+assets/*.part
+.env
+build/
+dist/
+*.spec

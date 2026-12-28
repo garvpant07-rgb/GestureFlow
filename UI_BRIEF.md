@@ -1,0 +1,5 @@
+# Desktop UI handoff
+
+Build a polished Windows desktop app around the existing engine, not a replacement gesture algorithm. Prefer a lightweight PySide6 interface with dark graphite surfaces, restrained violet accents, accessible contrast, and clear typography. Include start/pause, live speed 1–10, current gesture and camera status, optional camera preview (hidden by default), tray operation, saved settings and an explicit quit action. Camera activity must remain visible while capturing; release camera on exit and preferably when disabled. Preserve index-up/thumb-down behavior, tracking-loss stop, global Ctrl+Alt+G and Ctrl+Alt+Q, and emergency fail-safe. Keep camera processing off the UI thread and ensure hotkeys are registered and polled on their owning thread. No recording or uploads. Preserve the existing prototype as a fallback. Run existing tests and add UI integration tests. Provide Windows packaging instructions and validate the EXE on Windows before claiming it works.
+
+Figma initial concept: https://www.figma.com/design/IIs1F03Elm4Z8FqoY20Uft
